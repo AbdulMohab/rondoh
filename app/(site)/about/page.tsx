@@ -1,0 +1,5 @@
+/* eslint-disable @next/next/no-img-element */
+import type { Metadata } from 'next';
+import Link from 'next/link';
+export const metadata: Metadata = { title: 'About', description: 'How Rondoh makes five rings a day, and why only five.' };
+export default function Page() { return <main className="page"><div className="two about"><div><h1>We only make rings.</h1><p className="lead">No coffee cake. No cookies. Five glazed rings, made again every morning, until the last one is gone.</p></div><img src="/img/side-straw.webp" alt="A strawberry glazed ring seen from the side" width={900} height={900} /></div><div className="facts"><p><b>18 hours</b>The dough rests in the cold overnight, which makes it chewy and not bready.</p><p><b>90 seconds</b>Each side gets a minute and a half in the fryer. The pale stripe shows it floated properly.</p><p><b>5 flavors</b>We would sooner make five things very well than thirty things to fill a counter.</p></div><Link className="btn" href="/menu">See the five</Link></main>; }
